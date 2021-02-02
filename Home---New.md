@@ -4,3 +4,4 @@
 ***
 * Focus:
    * Networking
+     * [[ipconfig all]]
