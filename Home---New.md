@@ -2,5 +2,5 @@
 ## Class Journals
 * [[NET150]]
 ***
-# Focus:
-## Networking
+* Focus:
+** Networking
