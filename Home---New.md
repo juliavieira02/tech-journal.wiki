@@ -5,3 +5,6 @@
 * Focus:
    * Networking
      * [[ipconfig all]]
+     * [[ping]]
+     * [[tracert]]
+     * [[nslookup]]
