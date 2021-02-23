@@ -3,8 +3,8 @@
 ```
 enable
 ```
-> If the prompt is Switch (config)#...
+If the prompt is Switch (config)#...
 ```
 exit
 ```
-In order to view MAC/IP addresses associated with a computer/switch, just hover your mouse over the target device. 
+> In order to view MAC/IP addresses associated with a computer/switch, just hover your mouse over the target device. 
