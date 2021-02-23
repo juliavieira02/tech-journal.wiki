@@ -7,3 +7,4 @@ enable
 ```
 exit
 ```
+In order to view MAC/IP addresses associated with a computer/switch, just hover your mouse over the target device. 
