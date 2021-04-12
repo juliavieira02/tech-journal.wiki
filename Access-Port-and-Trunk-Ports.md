@@ -1,0 +1,3 @@
+Access Ports are used by switches for connections to PCs. Only one additional VLAN is checked off in the settings for each wire connection, like FastEthernet. This keeps each port isolated to one VLAN.
+
+Trunk Ports are used by switches for connections to other switches. Every VLAN being used is checked off in the settings for each wire connection, like FastEthernet. This allows all VLANs selected to work through multiple switches.
