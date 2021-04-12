@@ -1,5 +1,6 @@
 For each switch, do the following:
-***
+
+```
 Config -> VLAN Database
 Add all VLANS- Include a name and corresponding number (10,20,30...)
 Go under each port that will be used (FastEthernet, Giga). 
